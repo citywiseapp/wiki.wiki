@@ -62,7 +62,7 @@ For the issue you just filed, follow our Github workflow as described in the [To
 
 ### 10. Write Design Doc for your feature
 
-By now you have become acquainted with all the basics. Now let´s start with the real deal: write a design doc for your challenge and share it at during the next team meeting. Add a remark in the description of the next team meeting you will attend that you will pitch your design doc. You can use this [template](https://docs.google.com/document/d/1SFRO8U2toOlAaZ38dsuEU7Wm5fn41wvBCWKiwADqfmw/edit) for your design doc. If you don´t know how to write a design doc, check [here](https://www.industrialempathy.com/posts/design-docs-at-google/).
+By now you have become acquainted with all the basics. Now let´s start with the real deal: write a design doc for your challenge and share it at during the next team meeting. Add a remark in the description of the next team meeting you will attend that you will pitch your design doc. You can use this [template](https://docs.google.com/document/d/1SFRO8U2toOlAaZ38dsuEU7Wm5fn41wvBCWKiwADqfmw/edit) for your design doc. If you don´t know how to write a design doc, read [this](https://www.industrialempathy.com/posts/design-docs-at-google/).
 
 ### 11. Prepare kickoff presentation
 
@@ -70,7 +70,7 @@ We will have a kickoff event with your academic IDP supervisor. The goal is to d
 	
 ### 12. Give feedback on how you liked this onboarding
 
-Please send a short email to martin@citywise.app. Mention that you have finished the onboarding and attach the screenshot from step 5. If there was any information missing in this onboarding that would have helped you, please share it.
+Please send a short email to martin@citywise.app. Mention that you have finished the onboarding and attach the screenshot from step 7 (only applicable, if you work on the frontend). If there was any information missing in this onboarding that would have helped you, please share it.
 
 
 
