@@ -2,14 +2,13 @@
 To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, clicking the following link. You will get access a short time after.
 https://calendar.google.com/calendar/u/0?cid=ZTVxcmJ2Z21qMTY0MzY3bzhnbW84bWZvcGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 * Weekly meetings: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand what is going on in the company and learn from each other beyond. The high-level agenda of the meetings looks like this. Add a remark to next meeting that you will introduce yourself to the team.
-	
-	- Updates (5min)
-	- Big picture (5min)
-	- Priorities (20min)
-	- Feedback (10min)
-	- Roadblocks (10min)
-	- Shoutouts (5min)
-	- Action items (5min)
+    - Updates (5min)
+    - Big picture (5min)
+    - Priorities (20min)
+    - Feedback (10min)
+    - Roadblocks (10min)
+    - Shoutouts (5min)
+    - Action items (5min)
 1. Join Citywise WhatsApp Group
 	
 	3. Access Citywise Github repositories
