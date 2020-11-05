@@ -1,4 +1,5 @@
-Our Coding Paradigms
+# Our Coding Paradigms
+This page describes which patterns we follow to write comprehensible and maintainable code. 
 
 ## Frontend
 For the frontend, we follow a pragmatic architecture and state management paradigm, as described in https://blog.codemagic.io/flutter-tutorial-app-arhitecture-beginners/
