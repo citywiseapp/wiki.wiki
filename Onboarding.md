@@ -1,8 +1,6 @@
 1. Subscribe to Citywise Team Calendar
-To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by following and sending the following email link.
-[Request access via email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise20Calender "Titel")
-
-[Beschriftung des Hyperlinks](https://de.wikipedia.org/ "Titel, der beim Überfahren mit der Maus angezeigt wird")
+To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.
+[Compose access request email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender)
 
 * Weekly meetings: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand what is going on in the company and learn from each other beyond. The high-level agenda of the meetings looks like this. Add a remark to next meeting that you will introduce yourself to the team.
     - Updates (5min)
