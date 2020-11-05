@@ -6,7 +6,7 @@
 * Code repository
 * Code reviews
 * Wiki
-* Task management tool
+* Task management
 
 ### How we implement new features
 
