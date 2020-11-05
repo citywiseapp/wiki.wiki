@@ -68,7 +68,7 @@ Choose one repository and take 20 minutes to study some of its code on your loca
 ### 10. Do your first source code increment
 
 Find the latest issue that was added to the Github repository you work with. This will be the first issue or user story that you can solve to get going :)
-* Create a local branch from the main branch and name it in the following pattern: “IID-FixMadBug”, where the IID is the issue id from the attached ticket.
+* Create a local branch from the main branch and name it in the following pattern: “IID-FixMadBug”, where the IID is the issue id from the corresponding issue.
 * Write code to solve the issue 
 * open a PR back to main branch and add Martin (krutzcampo) as a reviewer
 In case your code is approved, your branch will be merged into main and deleted. While the PR is open, the ticket can stay in the “IN REVIEW” state, which helps us to keep track of everything. In the future, user stories will grow bigger and we can also do reviews within the team. Good luck and a lot of fun! Let me know if you have a question.
