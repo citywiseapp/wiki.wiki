@@ -5,9 +5,10 @@ Welcome to Citywise! We are glad to have you on board. Please read carefully thr
 ## To-Dos
 
 **1. Subscribe to Citywise Team Calendar**
-To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.1. d
+To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.
 [Compose access request email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender)
-* Weekly meetings: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand what is going on in the company and learn from each other beyond. The high-level agenda of the meetings looks like this. Add a remark to next meeting that you will introduce yourself to the team.
+
+**Weekly meetings**: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand what is going on in the company and learn from each other beyond. The high-level agenda of the meetings looks like this. Add a remark to next meeting that you will introduce yourself to the team.
 * Updates (5min)
 * Big picture (5min)
 * Priorities (20min)
@@ -21,30 +22,30 @@ Write the following email to request access to Github. Use the same email addres
 mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Github
 In order to identify team members easily, please add a meaningful username and avatar to your Github profile.
 	
-	4. Understand our Github Workflow
-	Read and understand the Github section in the Wiki. 
+4. Understand our Github Workflow
+Read and understand the Github section in the Wiki. 
+
+5. Understand our Coding Paradigms
+Read the section Coding in the Wiki
 	
-	5. Understand our Coding Paradigms
-	Read the section Coding in the Wiki
+6. Set up coding environment
+* Clone the Github repositories you need for your assignment on your machine. 
+* Install your preferred IDE (VS Code recommended) with all necessary extensions. You can find a list of recommended extension in the Tooling/VSCode section. 
+* Install the latest version of Android Studio on your machine. (Android compilation, emulation)
 	
-	6. Set up coding environment
-		○ Clone the Github repositories you need for your assignment on your machine. 
-		○ Install your preferred IDE (VS Code recommended) with all necessary extensions. You can find a list of recommended extension in the Tooling/VSCode section. 
-		○ Install the latest version of Android Studio on your machine. (Android compilation, emulation)
-	
-	7. Set up Firebase project
-	The Citywise backend is hosted on Google Firebase. Citywise currently uses the following Firebase features: 
-	•	Storage (cloud object storage), 
-	•	Firestore (cloud database),
-	•	Functions (scalable cloud functions),  
-	•	Authentication (user authentication), 
-	•	Hosting (web content hosting) 
-	
-		○ Register for Firebase with your personal Google account (no worries, it´s free)
-		○ Set up a new Firebase project called citywise-dev. 
-		○ Activate all features mentioned above
-		○ Connect your locally cloned App to your Firebase project, as explained in
-https://firebase.google.com/docs/flutter/setup
+7. Set up Firebase project
+The Citywise backend is hosted on Google Firebase. Citywise currently uses the following Firebase features: 
+* Storage (cloud object storage), 
+* Firestore (cloud database),
+* Functions (scalable cloud functions),  
+* Authentication (user authentication), 
+* Hosting (web content hosting) 
+
+Now set up your own Firebase account and project	
+* Register for Firebase with your personal Google account (no worries, it´s free)
+* Set up a new Firebase project called citywise-dev. 
+* Activate all features mentioned above
+* Connect your locally cloned App to your Firebase project, as explained [here](https://firebase.google.com/docs/flutter/setup)
 	
 	8. Emulate the App
 	Run the latest stable version of Citywise in the Android emulator on your machine, register one new user, share one random post and take a screenshot of the post screen and attach it to the following email: 
