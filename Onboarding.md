@@ -48,7 +48,7 @@ Now set up your own Firebase account and project
 * Connect your locally cloned App to your Firebase project, as explained [here](https://firebase.google.com/docs/flutter/setup)
 	
 
-### 7. Emulate the App (continue with 8, if you only work on the backend)
+### 7. Emulate the App (skip, if you only work on the backend)
 
 Run the latest stable version of Citywise in the Android emulator on your machine, register one new user, share one random post and take a screenshot of the post screen and attach it to this [email](mailto:martin@citywise.app?subject=Check%20Out%20My%20First%20Post)
 	
