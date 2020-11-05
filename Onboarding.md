@@ -6,8 +6,8 @@ We are glad to have you on board. Please read carefully through this page to get
 
 ### 1. Subscribe to Citywise Team Calendar
 
-To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.
-[Compose access request email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender)
+To stay up to date with all events happening within Citywise. Send [this email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender) to request access to the Citywise Google Calendar. Leave the email body empty.
+
 
 **Weekly meetings**: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand what is going on in the company and learn from each other beyond. You can add your own agenda points, if you have something to share. Add a comment to the next weekly meeting in the team calender that you will introduce yourself to the team.
 
@@ -19,11 +19,11 @@ In order to identify team members easily, please add a meaningful username and a
 	
 ### 3. Understand our Github Workflow
 
-Read and understand the Github section in the Wiki. 
+Read and understand the [Github](https://github.com/citywiseapp/wiki/wiki/github) section in the Wiki
 
 ### 4. Understand our Coding Paradigms
 
-Read the section Coding in the Wiki
+Read and understand the [Coding](https://github.com/citywiseapp/wiki/wiki/Coding) section in the Wiki
 	
 ### 6. Set up coding environment
 
