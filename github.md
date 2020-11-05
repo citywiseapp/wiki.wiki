@@ -17,15 +17,15 @@ When working on a new feature, follow this procedure:
 Our Github workflow:
 We use the [Shared Repository Model](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-collaborative-development-models). When bugs, feature requests are identified, they are filed as issues with an automatically generated issue ID (IID).
 
-	• Understand branches name convention
+* Understand branches name convention
 https://gist.github.com/digitaljhelms/4287848
-	• Unterstand workflow
+* Unterstand workflow
 https://guides.github.com/introduction/flow/
 
 Repositories
-	• Mobile: Dart code for the Citywise Flutter App (iOS and Android)
-	• Web: Dart code for the Citywise Flutter website (https://citywise.app)
-	• Backend: TypeScript code for Firebase node.js Cloud Functions
+* Mobile: Dart code for the Citywise Flutter App (iOS and Android)
+* Web: Dart code for the Citywise Flutter website (https://citywise.app)
+* Backend: TypeScript code for Firebase node.js Cloud Functions
 	
-	Depending on your assignment, you will have access to one or more of our repositories
+Depending on your assignment, you will have access to one or more of our repositories
 	
