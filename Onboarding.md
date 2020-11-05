@@ -1,6 +1,6 @@
-# Onboarding
+# Welcome to Citywise
 
-Welcome to Citywise! We are glad to have you on board. Please read carefully through this page to get you properly set up and running on your first day.
+We are glad to have you on board. Please read carefully through this page to get you properly set up and running on your first day.
 
 ## To-Dos
 
