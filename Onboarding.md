@@ -1,7 +1,7 @@
 1. Subscribe to Citywise Team Calendar
 To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by following and sending the following email link.
 [Request access via email]
-(mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise20Calender)
+(mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise20Calender "Titel")
 
 [Beschriftung des Hyperlinks](https://de.wikipedia.org/ "Titel, der beim Überfahren mit der Maus angezeigt wird")
 
