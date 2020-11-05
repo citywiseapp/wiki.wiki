@@ -21,8 +21,8 @@ When working on a new feature, follow this procedure:
 * The product manager in charge, will review your pull request and merge it to the main branch, if appropriate
 
 ### More insight on how we use Github
-We use the [Shared Repository Model](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-collaborative-development-models). 
 
+* We use the [Shared Repository Model](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-collaborative-development-models). 
 * Understand branches name convention
 https://gist.github.com/digitaljhelms/4287848
 * Unterstand workflow
