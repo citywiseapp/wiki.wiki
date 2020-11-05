@@ -2,25 +2,26 @@
 
 ## Github
 
-### Our Github usages
+### What we use Github for
 * Code repository
 * Code reviews
 * Wiki
 * Task management tool
 
-### Branching workflow
+### How we implement new features
 
 When working on a new feature, follow this procedure:
 
-* Clone the latest version of main branch locally to your machine. 
-* 
+* The first starting point is always an issue. When bugs or feature requests are identified, they are filed by any team member as an issue. Every issue has an automatically generated issue ID (IID)
+* Clone the latest version of main branch locally to your machine
+* Create a branch with the name IID-YourAwesomeFeature, where IID is the ID of the issue you will work on
 * Write readable and maintainable code
-* Check if 
-* File a pull request, once you have achieved a code maturity that you think it is ready to be merged back into main.
-* The product manager in charge, will review your pull request and merge it to the main branch, if appropriate.
+* Check if a maturer version of main branch has become available and **locally** merge it to your feature branch. Fix any occurring issues.
+* Once you have achieved code maturity to a level that you would want to merge your feature branch back into main, push your feature branch to Github and file a pull request.
+* The product manager in charge, will review your pull request and merge it to the main branch, if appropriate
 
-### Misc
-We use the [Shared Repository Model](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-collaborative-development-models). When bugs, feature requests are identified, they are filed as issues with an automatically generated issue ID (IID).
+### More insight on how we use Github
+We use the [Shared Repository Model](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-collaborative-development-models). 
 
 * Understand branches name convention
 https://gist.github.com/digitaljhelms/4287848
