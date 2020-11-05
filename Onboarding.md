@@ -1,4 +1,4 @@
-**1. Subscribe to Citywise Team Calendar**
+# Subscribe to Citywise Team Calendar**
 
 To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.
 [Compose access request email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender)
@@ -12,9 +12,7 @@ To stay up to date with all events happening within Citywise. Request access to 
     - Shoutouts (5min)
     - Action items (5min)
 
-1. Join Citywise WhatsApp Group
-
-3. Access Citywise Github repositories
+**3. Access Citywise Github repositories**
 Write the following email to request access to Github. Use the same email address you (will) use for your Github account.
 mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Github
 In order to identify team members easily, please add a meaningful username and avatar to your Github profile.
