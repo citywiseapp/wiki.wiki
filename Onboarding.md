@@ -4,7 +4,7 @@ We are glad to have you on board. Please read carefully through this page to get
 
 ## First day To-Dos
 
-###1. Subscribe to Citywise Team Calendar
+### 1. Subscribe to Citywise Team Calendar
 
 To stay up to date with all events happening within Citywise. Request access to the Citywise Google Calendar, by clicking the following link. Sending the email with empty body.
 [Compose access request email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender)
