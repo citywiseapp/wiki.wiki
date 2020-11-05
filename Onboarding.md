@@ -45,10 +45,7 @@ Now set up your own Firebase account and project
 * Register for Firebase with your personal Google account (no worries, it´s free).
 * Set up a new Firebase project called citywise-dev. 
 * Activate all features that you need for your assignment. Feel free to ask, if you are not sure which you need.
-
-(If you only work on the backend, continue with #7)
-
-* Connect your locally cloned App to your Firebase project, as explained [here](https://firebase.google.com/docs/flutter/setup).
+* Only if you work on the frontend: Connect your locally cloned App to your Firebase project, as explained [here](https://firebase.google.com/docs/flutter/setup).
 	
 
 ### 7. Emulate the App (skip, if you only work on the backend)
