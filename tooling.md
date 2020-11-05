@@ -35,7 +35,7 @@ https://guides.github.com/introduction/flow/
 	
 Depending on your assignment, you will have access to one or more of our repositories
 	
-## Code Editor
+## VS Code
 VSCode is the recommended code editor. Sophisticated tooling is available for VSCode to work with our Tech-Stack, in particular Flutter and Node.js.
 
 Recommended extensions
