@@ -9,7 +9,7 @@ We are glad to have you on board. Please read carefully through this page to get
 To stay up to date with all events happening within Citywise. Send [this email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Calender) to request access to the Citywise Google Calendar. Leave the email body empty.
 
 
-    **Weekly meetings**: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand       what is going on in the company and learn from each other beyond. You can add your own agenda points, if you have something to share. Add a comment to the next weekly meeting in the team calender that you will introduce yourself to the team.
+**Weekly meetings**: every Monday at 11am, we have our 60min weekly meeting where we update each other. The focus of the meetings is to understand            what is going on in the company and learn from each other beyond. You can add your own agenda points, if you have something to share. Add a comment to     the next weekly meeting in the team calender that you will introduce yourself to the team.
 
 ### 2. Access Citywise Github repositories
 
