@@ -13,7 +13,7 @@ To stay up to date with all events happening within Citywise. Send [this email](
 
 ### 2. Access Citywise Github repositories
 
-Write [this email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Github) to request access to Github. Use the same email address you will want use for your Github account.
+Write [this email](mailto:martin@citywise.app?subject=Add%20Me%20To%20Citywise%20Github) to request access to the Citywise Github repositories. Use the same email address you will want use for your Github account.
 
 In order to identify team members easily, please add a meaningful username and avatar to your Github profile.
 	
