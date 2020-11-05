@@ -8,6 +8,14 @@
 * Wiki
 * Task management
 
+### Citywise Repositories
+* Mobile: Dart code for the Citywise Flutter App (iOS and Android)
+* Web: Dart code for the Citywise Flutter website (https://citywise.app)
+* Backend: TypeScript code for Firebase node.js Cloud Functions
+	
+Depending on your assignment, you will have access to one or more of our repositories
+	
+
 ### How we implement new features
 
 When working on a new feature, follow this procedure:
@@ -28,13 +36,6 @@ https://gist.github.com/digitaljhelms/4287848
 * Unterstand workflow
 https://guides.github.com/introduction/flow/
 
-### Citywise Repositories
-* Mobile: Dart code for the Citywise Flutter App (iOS and Android)
-* Web: Dart code for the Citywise Flutter website (https://citywise.app)
-* Backend: TypeScript code for Firebase node.js Cloud Functions
-	
-Depending on your assignment, you will have access to one or more of our repositories
-	
 ## VS Code
 VSCode is the recommended code editor. Sophisticated tooling is available for VSCode to work with our Tech-Stack, in particular Flutter and Node.js.
 
