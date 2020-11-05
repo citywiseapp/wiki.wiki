@@ -54,20 +54,15 @@ Run the latest stable version of Citywise in the Android emulator on your machin
 	
 ### 8. Find a bug or room for improvement
 
-Citywise App runs stable, but bugs and UX flaws can hide everywhere.
-Choose one repository and take 20 minutes to study some of its code on your local environment. Try to find a bug in the code. If you can’t find any bug at all, then identify a major usability or experience flaw. Please report your discovery as a new issue to the matching repository on Github. Don´t forget to add a meaningful description and screenshot. Let’s see what you can find :)
+Citywise App runs stable, but bugs and UX flaws may be discovered. Choose one repository and take 20 minutes to study some of its code on your local environment. Try to find a bug in the code. If you can’t find any bug at all, then identify a major usability or experience flaw. Please report your discovery as a new issue to the matching repository on Github. Don´t forget to add a meaningful description and screenshot. Let’s see what you can find :)
 	
 ### 9. Do your first source code increment
 
-Find the latest issue that was added to the Github repository you work with. This will be the first issue or user story that you can solve to get going :)
-* Create a local branch from the main branch and name it in the following pattern: “IID-FixMadBug”, where the IID is the issue id from the corresponding issue.
-* Write code to solve the issue 
-* open a PR back to main branch and add Martin (krutzcampo) as a reviewer
-In case your code is approved, your branch will be merged into main and deleted. While the PR is open, the ticket can stay in the “IN REVIEW” state, which helps us to keep track of everything. In the future, user stories will grow bigger and we can also do reviews within the team. Good luck and a lot of fun! Let me know if you have a question.
-	
+For the issue you just filed, follow our Github workflow as described in the [Tooling](https://github.com/citywiseapp/wiki/wiki/tooling) section. Code a fix to the issue and file a pull request once your done. You have made your first contribution to Citywise. Awesome!
+
 ### 10. Write Design Doc for your feature
 
-Write a design doc for your feature and share it at during the next team meeting. Add a remark in the description of the next team meeting you will attend that you will pitch your design doc. You can use this [template](https://docs.google.com/document/d/1SFRO8U2toOlAaZ38dsuEU7Wm5fn41wvBCWKiwADqfmw/edit) for your design doc.
+By now you have become acquainted with all the basics. Now let´s start with the real deal: write a design doc for your challenge and share it at during the next team meeting. Add a remark in the description of the next team meeting you will attend that you will pitch your design doc. You can use this [template](https://docs.google.com/document/d/1SFRO8U2toOlAaZ38dsuEU7Wm5fn41wvBCWKiwADqfmw/edit) for your design doc. If you don´t know how to write a design doc, check [here](https://www.industrialempathy.com/posts/design-docs-at-google/).
 
 ### 11. Prepare kickoff presentation
 
